@@ -1,0 +1,17 @@
+[package]
+name = "laravel-rust-admin"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Ready-made Admin model for Laravel for Rust: admins table, an admin session guard beside the user one, and a cached count"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-admin"
+keywords = ["laravel", "admin", "auth", "authentication"]
+
+[dependencies]
+laravel-rust = { version = "0.1.4", default-features = false, features = ["database"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.1.4", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
