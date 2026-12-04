@@ -2,6 +2,10 @@
 
 # Laravel Rust Admin
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-admin?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-admin/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-admin/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-admin/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-admin?style=flat-square)](LICENSE.md)
+
 A ready-made `Admin` model for [Laravel for Rust](https://laravel.com/rust). It's the admins table the jeffersongoncalves starter kits share, and it comes with:
 
 - the `admins` migration (status, profile columns, custom fields)
