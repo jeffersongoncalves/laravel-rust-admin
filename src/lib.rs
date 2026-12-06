@@ -288,11 +288,12 @@ pub struct AdminServiceProvider;
 
 impl ServiceProvider for AdminServiceProvider {
     fn register(&self, app: &mut Registrar) {
-        app.migrations()
-            .add(laravel::db::migrations!("database/migrations"));
+        app.migrations().add(migrations());
         app.events().listen(forget_count_on_create);
         app.events().listen(forget_count_on_delete);
         app.instance(AdminSession);
         app.instance(ActiveAdmins);
     }
 }
+
+laravel::db::migrations!(fn migrations = "database/migrations");
