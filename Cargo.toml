@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-admin"
+name = "jg-laravel-rust-admin"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Ready-made Admin model for Laravel for Rust: admins table, an adm
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-admin"
 keywords = ["laravel", "admin", "auth", "authentication"]
+
+[lib]
+name = "laravel_rust_admin"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
