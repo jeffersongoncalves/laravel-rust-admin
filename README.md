@@ -21,7 +21,7 @@ Rust port of [jeffersongoncalves/laravel-admin](https://github.com/jeffersongonc
 
 ```toml
 [dependencies]
-jg-laravel-rust-admin = "0.2"
+jeffersongoncalves-laravel-rust-admin = "0.2"
 ```
 
 ```rust
