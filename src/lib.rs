@@ -213,7 +213,7 @@ impl AdminSession {
 impl RequestGuard for AdminSession {
     type User = Admin;
 
-    async fn user(&self, request: &Request) -> laravel::Result<Option<Admin>> {
+    async fn user(&self, request: &mut Request) -> laravel::Result<Option<Admin>> {
         let Ok(session) = request.session() else {
             return Ok(None);
         };
